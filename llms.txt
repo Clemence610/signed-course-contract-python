@@ -1,0 +1,19 @@
+# signed-course-contract-python
+
+> A Python ADR example for signing course contracts and returning expiring downloads.
+
+## What this repository proves
+
+User outcome: A compact typed workflow that ties a learner deadline to a signed document and temporary download.
+Use case: course contract signing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.pdf.sign`
+
+Infrai capabilities used: pdf.sign, storage.object.put, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_contract_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
